@@ -1,0 +1,58 @@
+{
+ "patch": "CVE-2023-46218.patch",
+ "cve": "CVE-2023-46218",
+ "branch": "debian/bookworm",
+ "debian_commit": "81506830759fcf08d13ff6e36b5e3c8a8d6dee12",
+ "verdict": null,
+ "detail": "",
+ "debian_version": "7.88.1-10+deb12u15",
+ "base_tag": "curl-7_88_1",
+ "upstream_fixed": "2b0994c29a721c91c572cff7808c572a24d251eb",
+ "upstream_parent": "006977859dcc4b8670878bd669276d778a2715bb",
+ "debian_patch_sha256": "c32c44a48cb834ab683c60a2b236d67c6265930b964aed5155c318e0f1b116dd",
+ "target_file": "lib/cookie.c",
+ "series_applied": [
+  {
+   "patch": "CVE-2023-38546.patch",
+   "sha256": "a4ed4237930c029bdd707b46c2b630a89f49370fe6f2d72a2ab0dc91f8e128e3"
+  },
+  {
+   "patch": "CVE-2023-46218.patch",
+   "sha256": "c32c44a48cb834ab683c60a2b236d67c6265930b964aed5155c318e0f1b116dd"
+  }
+ ],
+ "files": {
+  "U0": {
+   "lib/cookie.c": "1ba5382e88ebe2b65da9f8b793bb56a790cd593fe9cc2a622cddc658c0596690"
+  },
+  "U1": {
+   "lib/cookie.c": "5b4988b7a71e3a2ba6ddcb9b6c070201af7de9a322a35a452427fa70693d3139"
+  },
+  "D0": {
+   "lib/cookie.c": "ad4d08094df1102b38f462111b9f4ba967d2954e42b354d607956f06fcba3ab2"
+  },
+  "D1": {
+   "lib/cookie.c": "db5717a16600f60c296407bdd2ce48d268613c2c24c68a58631a25fe28b4f333"
+  }
+ },
+ "functions": {
+  "U": [
+   {
+    "name": "Curl_cookie_add",
+    "before": true,
+    "after": true
+   }
+  ],
+  "D": [
+   {
+    "name": "Curl_cookie_add",
+    "before": true,
+    "after": true
+   }
+  ]
+ },
+ "changes_outside_functions": {
+  "U": 0,
+  "D": 0
+ }
+}

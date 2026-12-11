@@ -1,0 +1,74 @@
+{
+ "patch": "CVE-2023-27536.patch",
+ "cve": "CVE-2023-27536",
+ "branch": "debian/bookworm",
+ "debian_commit": "81506830759fcf08d13ff6e36b5e3c8a8d6dee12",
+ "verdict": null,
+ "detail": "",
+ "debian_version": "7.88.1-10+deb12u15",
+ "base_tag": "curl-7_88_1",
+ "upstream_fixed": "cb49e67303dbafbab1cebf4086e3ec15b7d56ee5",
+ "upstream_parent": "b725fe1944b45406676ea3aff333ae3085a848d9",
+ "debian_patch_sha256": "68782a17bff672149b19d0fbec89016f52daf7d476aea29d6e6876151e342315",
+ "target_file": "lib/url.c",
+ "series_applied": [
+  {
+   "patch": "CVE-2023-27538.patch",
+   "sha256": "de986f7d2f279d8ca5a7cd3a009d34de4ddfd359e152b2b1ac5f3a8b09f13ede"
+  },
+  {
+   "patch": "CVE-2023-27535.patch",
+   "sha256": "054abbcdbc07394d7032ec6e98706d9a1e1ff4c87fa8a332d1c859777d5620f7"
+  },
+  {
+   "patch": "CVE-2023-27536.patch",
+   "sha256": "68782a17bff672149b19d0fbec89016f52daf7d476aea29d6e6876151e342315"
+  }
+ ],
+ "files": {
+  "U0": {
+   "lib/url.c": "d89f4681e40f514ce8dbcb123fe90488b23e90eebdc3b0c56f9d8b4c980a1747",
+   "lib/urldata.h": "69e37c2f4af4ed90cabe201c024e2e1e1fad2ff7c7637cdfd0411fbb4411b97f"
+  },
+  "U1": {
+   "lib/url.c": "054fb1c69718c994204017be465808e5478cf5c9ba464cf021a0af5f81ecb889",
+   "lib/urldata.h": "8aba429de49d23c83740192939e12db6edd5316388f3116e42639d1b5af0b64f"
+  },
+  "D0": {
+   "lib/url.c": "be17fde7d690aa7624055b7249a12b55a9a40d15a4c3553dbcd5d88de3d8e400"
+  },
+  "D1": {
+   "lib/url.c": "13123f7db17db32e66f862961a52ec9c1f10e7800534eaa71a54545363d5f2cf"
+  }
+ },
+ "functions": {
+  "U": [
+   {
+    "name": "ConnectionExists",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "allocate_conn",
+    "before": true,
+    "after": true
+   }
+  ],
+  "D": [
+   {
+    "name": "ConnectionExists",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "allocate_conn",
+    "before": true,
+    "after": true
+   }
+  ]
+ },
+ "changes_outside_functions": {
+  "U": 1,
+  "D": 0
+ }
+}

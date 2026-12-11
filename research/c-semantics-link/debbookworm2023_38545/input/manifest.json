@@ -1,0 +1,54 @@
+{
+ "patch": "CVE-2023-38545.patch",
+ "cve": "CVE-2023-38545",
+ "branch": "debian/bookworm",
+ "debian_commit": "81506830759fcf08d13ff6e36b5e3c8a8d6dee12",
+ "verdict": null,
+ "detail": "",
+ "debian_version": "7.88.1-10+deb12u15",
+ "base_tag": "curl-7_88_1",
+ "upstream_fixed": "fb4415d8aee6c1045be932a34fe6107c2f5ed147",
+ "upstream_parent": "09e25b9d94f4106eac8ca3a43b221bdc66f405e4",
+ "debian_patch_sha256": "26fff6b325ac6cea6f95b8840e6b3e36b650229bf98bbcf2e8fdfaa651189cc0",
+ "target_file": "lib/socks.c",
+ "series_applied": [
+  {
+   "patch": "CVE-2023-38545.patch",
+   "sha256": "26fff6b325ac6cea6f95b8840e6b3e36b650229bf98bbcf2e8fdfaa651189cc0"
+  }
+ ],
+ "files": {
+  "U0": {
+   "lib/socks.c": "d6581154231c00d566ec24a748e65652f579c35def8e8935b9542908a02fe6dc"
+  },
+  "U1": {
+   "lib/socks.c": "e260baf31fb32b438a4b5fbdcd2037bc64bfc5f94dad473a14e61ca56946d48e"
+  },
+  "D0": {
+   "lib/socks.c": "8f5561e1025995fbf528cf98a601ffc09300f09d741009ebef6fb408a01bd3d8"
+  },
+  "D1": {
+   "lib/socks.c": "fa291193b84e35f15cab225b67a094db2315d5a5178c47b16bdaa9941cbb5bf1"
+  }
+ },
+ "functions": {
+  "U": [
+   {
+    "name": "do_SOCKS5",
+    "before": true,
+    "after": true
+   }
+  ],
+  "D": [
+   {
+    "name": "do_SOCKS5",
+    "before": true,
+    "after": true
+   }
+  ]
+ },
+ "changes_outside_functions": {
+  "U": 0,
+  "D": 0
+ }
+}

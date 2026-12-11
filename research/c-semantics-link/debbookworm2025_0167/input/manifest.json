@@ -1,0 +1,58 @@
+{
+ "patch": "CVE-2025-0167.patch",
+ "cve": "CVE-2025-0167",
+ "branch": "debian/bookworm",
+ "debian_commit": "81506830759fcf08d13ff6e36b5e3c8a8d6dee12",
+ "verdict": null,
+ "detail": "",
+ "debian_version": "7.88.1-10+deb12u15",
+ "base_tag": "curl-7_88_1",
+ "upstream_fixed": "0e120c5b925e8ca75d5319e319e5ce4b8080d8eb",
+ "upstream_parent": "abf8062449f0a5000284bebdcea3c692cc6e3de4",
+ "debian_patch_sha256": "56bdea548fda2d6429cfe7590d00d67cd64f48eb9072d119997f53447909604c",
+ "target_file": "lib/netrc.c",
+ "series_applied": [
+  {
+   "patch": "CVE-2024-11053.patch",
+   "sha256": "f28057be134da45e850726c92e28cb996f452fc4b166bcc0deea8b3ff27a45a9"
+  },
+  {
+   "patch": "CVE-2025-0167.patch",
+   "sha256": "56bdea548fda2d6429cfe7590d00d67cd64f48eb9072d119997f53447909604c"
+  }
+ ],
+ "files": {
+  "U0": {
+   "lib/netrc.c": "33cf11c085049567bc56852a146390d491ea70368a6a6e934bcdaf6f6b2dd8a0"
+  },
+  "U1": {
+   "lib/netrc.c": "c06c4dcfb077b42fcb26e5907a0b5b1b965a68c39e9fefdae76162af4704252a"
+  },
+  "D0": {
+   "lib/netrc.c": "1c6596e7c309b45311e49f462b87ef605cba8dc484d88126bab3c9f6539fe9ab"
+  },
+  "D1": {
+   "lib/netrc.c": "28f2ad8b8518dd61527f3463c47bd32fd07dd9d74bce70b03fae7b3e1d2f8bd7"
+  }
+ },
+ "functions": {
+  "U": [
+   {
+    "name": "parsenetrc",
+    "before": true,
+    "after": true
+   }
+  ],
+  "D": [
+   {
+    "name": "parsenetrc",
+    "before": true,
+    "after": true
+   }
+  ]
+ },
+ "changes_outside_functions": {
+  "U": 0,
+  "D": 0
+ }
+}

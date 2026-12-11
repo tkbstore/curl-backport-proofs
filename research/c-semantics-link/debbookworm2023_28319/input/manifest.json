@@ -1,0 +1,54 @@
+{
+ "patch": "CVE-2023-28319.patch",
+ "cve": "CVE-2023-28319",
+ "branch": "debian/bookworm",
+ "debian_commit": "81506830759fcf08d13ff6e36b5e3c8a8d6dee12",
+ "verdict": null,
+ "detail": "",
+ "debian_version": "7.88.1-10+deb12u15",
+ "base_tag": "curl-7_88_1",
+ "upstream_fixed": "8e21b1a05f3c0ee098dbcb6c3d84cb61f102a122",
+ "upstream_parent": "5d36bdf490af6aeab3796660a044e1c0e1620ecc",
+ "debian_patch_sha256": "71c765cf6e1e1013884d632b617fbc416552b6615d1b5c1a1b1b41130dd4ecfa",
+ "target_file": "lib/vssh/libssh2.c",
+ "series_applied": [
+  {
+   "patch": "CVE-2023-28319.patch",
+   "sha256": "71c765cf6e1e1013884d632b617fbc416552b6615d1b5c1a1b1b41130dd4ecfa"
+  }
+ ],
+ "files": {
+  "U0": {
+   "lib/vssh/libssh2.c": "f5068af39fbb9cc101ee857da4cf6e1d5caf6f63b53d4424a0e70128e8f874e7"
+  },
+  "U1": {
+   "lib/vssh/libssh2.c": "7e6f5b4ce8fe8615e9a9df10bfd9704dff685e099da680bbab1b4c7be40dbaf8"
+  },
+  "D0": {
+   "lib/vssh/libssh2.c": "439001d1f33aa53542d727189b7cb326661285f397048f47848b0fa1dcd0c081"
+  },
+  "D1": {
+   "lib/vssh/libssh2.c": "e9f297ee63ff8b205929361e72621d0954ae74f64efe6a2ebfb30581d831f57e"
+  }
+ },
+ "functions": {
+  "U": [
+   {
+    "name": "ssh_check_fingerprint",
+    "before": true,
+    "after": true
+   }
+  ],
+  "D": [
+   {
+    "name": "ssh_check_fingerprint",
+    "before": true,
+    "after": true
+   }
+  ]
+ },
+ "changes_outside_functions": {
+  "U": 0,
+  "D": 0
+ }
+}

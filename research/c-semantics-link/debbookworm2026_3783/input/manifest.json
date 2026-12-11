@@ -1,0 +1,66 @@
+{
+ "patch": "CVE-2026-3783.patch",
+ "cve": "CVE-2026-3783",
+ "branch": "debian/bookworm",
+ "debian_commit": "81506830759fcf08d13ff6e36b5e3c8a8d6dee12",
+ "verdict": null,
+ "detail": "",
+ "debian_version": "7.88.1-10+deb12u15",
+ "base_tag": "curl-7_88_1",
+ "upstream_fixed": "e3d7401a32a46516c9e5ee877e613e62ed35bddc",
+ "upstream_parent": "1495489c41d10ab9198caee8506be145b450b8a8",
+ "debian_patch_sha256": "3aa721fae62fe22d2dca20ad5e906dd9a2ae824f806c215b71e175ee6871fd0a",
+ "target_file": "lib/http.c",
+ "series_applied": [
+  {
+   "patch": "fix-unix-domain-socket.patch",
+   "sha256": "14d5d866fa4674c271ad9b4b478a28f33c364c5a2fa3a58d67ecded0b4324d48"
+  },
+  {
+   "patch": "CVE-2023-28322.patch",
+   "sha256": "8fc565acaa860c3372b3cb4ab258ee2bfd306534e1cd6038b969701ae0afad4a"
+  },
+  {
+   "patch": "CVE-2023-38039.patch",
+   "sha256": "4464987628492b6b283ca80f6a3f61cdc529977c12019954bfdca8a466ace9df"
+  },
+  {
+   "patch": "CVE-2026-3783.patch",
+   "sha256": "3aa721fae62fe22d2dca20ad5e906dd9a2ae824f806c215b71e175ee6871fd0a"
+  }
+ ],
+ "files": {
+  "U0": {
+   "lib/http.c": "2fcff9a25a6d0904e69d1ace4571cf511a9703c9d7681b8669b802d840d82de2"
+  },
+  "U1": {
+   "lib/http.c": "631e38143e92cddcac818bf220b95ebd99ab67c895eb0452270d0a1c815a40b6"
+  },
+  "D0": {
+   "lib/http.c": "0c9a637a1464abfd3083aaa37515f493900527e5eb464ee607241b1c77b69e8e"
+  },
+  "D1": {
+   "lib/http.c": "5d8c3cf775f8c16e623eac873702f0dc74ea495de873668ab3f0223101aa3134"
+  }
+ },
+ "functions": {
+  "U": [
+   {
+    "name": "output_auth_headers",
+    "before": true,
+    "after": true
+   }
+  ],
+  "D": [
+   {
+    "name": "output_auth_headers",
+    "before": true,
+    "after": true
+   }
+  ]
+ },
+ "changes_outside_functions": {
+  "U": 0,
+  "D": 0
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "patch": "CVE-2024-2004.patch",
+ "cve": "CVE-2024-2004",
+ "branch": "debian/bookworm",
+ "debian_commit": "81506830759fcf08d13ff6e36b5e3c8a8d6dee12",
+ "verdict": null,
+ "detail": "",
+ "debian_version": "7.88.1-10+deb12u15",
+ "base_tag": "curl-7_88_1",
+ "upstream_fixed": "17d302e56221f5040092db77d4f85086e8a20e0e",
+ "upstream_parent": "f0eacd94476b431bcea565f8f94e62e336e4fde0",
+ "debian_patch_sha256": "c62bdbf05fa3492f15ad0f44341f9fcde0bcdc91a9fcab458854a4816e3049bd",
+ "target_file": "lib/setopt.c",
+ "series_applied": [
+  {
+   "patch": "CVE-2023-27535.patch",
+   "sha256": "054abbcdbc07394d7032ec6e98706d9a1e1ff4c87fa8a332d1c859777d5620f7"
+  },
+  {
+   "patch": "CVE-2023-28322.patch",
+   "sha256": "8fc565acaa860c3372b3cb4ab258ee2bfd306534e1cd6038b969701ae0afad4a"
+  },
+  {
+   "patch": "CVE-2024-2004.patch",
+   "sha256": "c62bdbf05fa3492f15ad0f44341f9fcde0bcdc91a9fcab458854a4816e3049bd"
+  }
+ ],
+ "files": {
+  "U0": {
+   "lib/setopt.c": "00ae2abfd67b2cca34e7b8b627f99fc9970d34d81925d20f2c05075d387c3eb7"
+  },
+  "U1": {
+   "lib/setopt.c": "4e4068008c0c5c5f1067b10a0a635fc97c78b589a2efe944b3f55c7518a045b4"
+  },
+  "D0": {
+   "lib/setopt.c": "267e498edefcbae978e2fd003e395f48040e40fcefd626eac74de66f3f0a35d3"
+  },
+  "D1": {
+   "lib/setopt.c": "c104ec9b0cff809fb6f514990e94af2f5072df2296efc19f7a4a9e290c9415a8"
+  }
+ },
+ "functions": {
+  "U": [
+   {
+    "name": "protocol2num",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "Curl_vsetopt",
+    "before": true,
+    "after": true
+   }
+  ],
+  "D": [
+   {
+    "name": "protocol2num",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "Curl_vsetopt",
+    "before": true,
+    "after": true
+   }
+  ]
+ },
+ "changes_outside_functions": {
+  "U": 0,
+  "D": 0
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "patch": "CVE-2025-14524.patch",
+ "cve": "CVE-2025-14524",
+ "branch": "debian/bookworm",
+ "debian_commit": "81506830759fcf08d13ff6e36b5e3c8a8d6dee12",
+ "verdict": null,
+ "detail": "",
+ "debian_version": "7.88.1-10+deb12u15",
+ "base_tag": "curl-7_88_1",
+ "upstream_fixed": "1a822275d333dc6da6043497160fd04c8fa48640",
+ "upstream_parent": "bb134bba293ffd2128a43d17137e1fb2a84bdd47",
+ "debian_patch_sha256": "63c8b78ece28addfd18b42522cbc816bb2fb8c0dc4d15b8ab8c6d786509cbc1b",
+ "target_file": "lib/curl_sasl.c",
+ "series_applied": [
+  {
+   "patch": "CVE-2025-14524.patch",
+   "sha256": "63c8b78ece28addfd18b42522cbc816bb2fb8c0dc4d15b8ab8c6d786509cbc1b"
+  }
+ ],
+ "files": {
+  "U0": {
+   "lib/curl_sasl.c": "b7456ad9f88c5241a9171d6443fb5c61b336077cfe62bf9b1a97b069dc08cc92"
+  },
+  "U1": {
+   "lib/curl_sasl.c": "1c4b8e8e213f2008bd849873836f8c9371c5a1efd18a8aa37d623c7429727a4b"
+  },
+  "D0": {
+   "lib/curl_sasl.c": "c2f4d9950050556a9a264873d6e43508af5d9b65def78b0874052275840954eb"
+  },
+  "D1": {
+   "lib/curl_sasl.c": "859d9da93981dd0b50a32bd308842a45492bc287c80c22cf8b816ffbda97d317"
+  }
+ },
+ "functions": {
+  "U": [
+   {
+    "name": "sasl_choose_oauth",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "sasl_choose_oauth2",
+    "before": true,
+    "after": true
+   }
+  ],
+  "D": [
+   {
+    "name": "Curl_sasl_start",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "Curl_sasl_continue",
+    "before": true,
+    "after": true
+   }
+  ]
+ },
+ "changes_outside_functions": {
+  "U": 0,
+  "D": 0
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "patch": "CVE-2023-28320.patch",
+ "cve": "CVE-2023-28320",
+ "branch": "debian/bookworm",
+ "debian_commit": "81506830759fcf08d13ff6e36b5e3c8a8d6dee12",
+ "verdict": null,
+ "detail": "",
+ "debian_version": "7.88.1-10+deb12u15",
+ "base_tag": "curl-7_88_1",
+ "upstream_fixed": "13718030ad4b3209a7583b4f27f683cd3a6fa5f2",
+ "upstream_parent": "91b53efa4b6854dc3688f55bfb329b0cafcf5325",
+ "debian_patch_sha256": "6d07efbcbd9482e0a1e1407e96fb7327097432b7b73d1cc0e16435be97ce1d48",
+ "target_file": "lib/hostip.c",
+ "series_applied": [
+  {
+   "patch": "CVE-2023-28320.patch",
+   "sha256": "6d07efbcbd9482e0a1e1407e96fb7327097432b7b73d1cc0e16435be97ce1d48"
+  }
+ ],
+ "files": {
+  "U0": {
+   "lib/hostip.c": "b8bc93d08739665ee9272dcf92143e2c64987e09124a6acc8665504fdb284b32"
+  },
+  "U1": {
+   "lib/hostip.c": "94313ea201af40117ee1172a68935c35b03df9e13f81f7df4bd2e9a97d8649b7"
+  },
+  "D0": {
+   "lib/hostip.c": "bfccf08f93e8d3c84af82bbce99b2de69a695e14736cf724d5d9b8e329b73078"
+  },
+  "D1": {
+   "lib/hostip.c": "277b0b2b48feac7c32886fecf1ea94d867378a6f71f675d5e212cae00f427574"
+  }
+ },
+ "functions": {
+  "U": [
+   {
+    "name": "alarmfunc",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "Curl_resolv_timeout",
+    "before": true,
+    "after": true
+   }
+  ],
+  "D": [
+   {
+    "name": "alarmfunc",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "Curl_resolv_timeout",
+    "before": true,
+    "after": true
+   }
+  ]
+ },
+ "changes_outside_functions": {
+  "U": 4,
+  "D": 4
+ }
+}

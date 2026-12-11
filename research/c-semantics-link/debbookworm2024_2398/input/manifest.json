@@ -1,0 +1,89 @@
+{
+ "patch": "CVE-2024-2398.patch",
+ "cve": "CVE-2024-2398",
+ "branch": "debian/bookworm",
+ "debian_commit": "81506830759fcf08d13ff6e36b5e3c8a8d6dee12",
+ "verdict": null,
+ "detail": "",
+ "debian_version": "7.88.1-10+deb12u15",
+ "base_tag": "curl-7_88_1",
+ "upstream_fixed": "deca8039991886a559b67bcd6701db800a5cf764",
+ "upstream_parent": "1347cf255b6293730b506d63c583bb8ec6b63d4e",
+ "debian_patch_sha256": "83dc6ec68ade76e3da716af990ed93424f1f55db4af217ff2dd8896459db95fd",
+ "target_file": "lib/http2.c",
+ "series_applied": [
+  {
+   "patch": "CVE-2024-2398.patch",
+   "sha256": "83dc6ec68ade76e3da716af990ed93424f1f55db4af217ff2dd8896459db95fd"
+  }
+ ],
+ "files": {
+  "U0": {
+   "lib/http2.c": "f69ab2efe04e9cd46f53c26c94ff547e6b2852e9f3edc9f1d205500a32ad8267"
+  },
+  "U1": {
+   "lib/http2.c": "18111f6418d82b262bd3a4058c1ded4d44dac0777a8485c9ef78e05a5bdb7024"
+  },
+  "D0": {
+   "lib/http2.c": "9546fb682b2935e072ff6d6ca55e2b7c38991cef5ff55295c5bf3d8f8f6f751a"
+  },
+  "D1": {
+   "lib/http2.c": "2cc71746758e394b827e9f7f4de6412d07a02e1b3505f7de015713797ecf1e95"
+  }
+ },
+ "functions": {
+  "U": [
+   {
+    "name": "free_push_headers",
+    "before": false,
+    "after": true
+   },
+   {
+    "name": "http2_data_done",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "push_promise",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "on_header",
+    "before": true,
+    "after": true
+   }
+  ],
+  "D": [
+   {
+    "name": "http2_data_setup",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "free_push_headers",
+    "before": false,
+    "after": true
+   },
+   {
+    "name": "push_promise",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "on_header",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "http2_data_done",
+    "before": true,
+    "after": true
+   }
+  ]
+ },
+ "changes_outside_functions": {
+  "U": 0,
+  "D": 0
+ }
+}

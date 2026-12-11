@@ -1,0 +1,54 @@
+{
+ "patch": "CVE-2026-92392.patch",
+ "cve": "CVE-2026-92392",
+ "branch": "debian/trixie",
+ "debian_commit": "63b29614eb822b556fa4864421d31bb17f3f800b",
+ "verdict": null,
+ "detail": "",
+ "debian_version": "8.14.1-2+deb13u7",
+ "base_tag": "curl-8_14_1",
+ "upstream_fixed": "8b0744af5b1b631da5b938ca31c3f9895ad5a321",
+ "upstream_parent": "6cd9bb6eebf70cffb8a2e9b72023a57fbebe2a0b",
+ "debian_patch_sha256": "6582de3f4fb0efb897bc7fce0e9e8284cbe3e4b78913a8fa34f9ccc3763b5d10",
+ "target_file": "lib/multi.c",
+ "series_applied": [
+  {
+   "patch": "CVE-2026-92392.patch",
+   "sha256": "6582de3f4fb0efb897bc7fce0e9e8284cbe3e4b78913a8fa34f9ccc3763b5d10"
+  }
+ ],
+ "files": {
+  "U0": {
+   "lib/multi.c": "618a889e8f9268350239c05d58a3ff9af927fe0cf19e9be3c9436e73556344d3"
+  },
+  "U1": {
+   "lib/multi.c": "515ac0f1295a3c0c74d59e08059e7a6a4195bc1fe3fcbc5a7c58846149979a8a"
+  },
+  "D0": {
+   "lib/multi.c": "cc44363edc780fd2e737e9077e15cae6e56e65662809455b5b1145a1256cb278"
+  },
+  "D1": {
+   "lib/multi.c": "57f7adb81070c5ece268e031105f9d9a0424de05943bf6e9f1836bb174b02834"
+  }
+ },
+ "functions": {
+  "U": [
+   {
+    "name": "multi_done",
+    "before": true,
+    "after": true
+   }
+  ],
+  "D": [
+   {
+    "name": "multi_done",
+    "before": true,
+    "after": true
+   }
+  ]
+ },
+ "changes_outside_functions": {
+  "U": 0,
+  "D": 0
+ }
+}

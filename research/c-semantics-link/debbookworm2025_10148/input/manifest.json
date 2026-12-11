@@ -1,0 +1,64 @@
+{
+ "patch": "CVE-2025-10148.patch",
+ "cve": "CVE-2025-10148",
+ "branch": "debian/bookworm",
+ "debian_commit": "81506830759fcf08d13ff6e36b5e3c8a8d6dee12",
+ "verdict": null,
+ "detail": "",
+ "debian_version": "7.88.1-10+deb12u15",
+ "base_tag": "curl-7_88_1",
+ "upstream_fixed": "84db7a9eae8468c0445b15aa806fa7fa806fa0f2",
+ "upstream_parent": "7c9878ff0c8e6c4d3b6a112e4cbdaa7766940cc0",
+ "debian_patch_sha256": "66dfa5bb84f8980207cdee6eafa400dfb1e832b1fc480744b74b1bd9eb3f22e4",
+ "target_file": "lib/ws.c",
+ "series_applied": [
+  {
+   "patch": "CVE-2025-10148.patch",
+   "sha256": "66dfa5bb84f8980207cdee6eafa400dfb1e832b1fc480744b74b1bd9eb3f22e4"
+  }
+ ],
+ "files": {
+  "U0": {
+   "lib/ws.c": "4715a3b31693836cc275070ecd48b70aaa5de03376534823171414eccd15d9e1"
+  },
+  "U1": {
+   "lib/ws.c": "4b94d199f2b1a673e52391350e8bb34daf3d287dd17db628c4f2b77d923c2196"
+  },
+  "D0": {
+   "lib/ws.c": "8df9f9391add6612ba50b0f6af9f997f6d3cfb02445cace57154e158d188187a"
+  },
+  "D1": {
+   "lib/ws.c": "9ed1f2bbe9018b0a8869599828594acf2aa45f2ca637a8a202287f960228a5f8"
+  }
+ },
+ "functions": {
+  "U": [
+   {
+    "name": "ws_enc_add_frame",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "Curl_ws_accept",
+    "before": true,
+    "after": true
+   }
+  ],
+  "D": [
+   {
+    "name": "Curl_ws_accept",
+    "before": true,
+    "after": true
+   },
+   {
+    "name": "ws_packethead",
+    "before": true,
+    "after": true
+   }
+  ]
+ },
+ "changes_outside_functions": {
+  "U": 0,
+  "D": 0
+ }
+}
